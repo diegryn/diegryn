@@ -36,6 +36,9 @@
 .press-photo:hover img { box-shadow: 0 0 0 1px rgba(185,140,255,.45); }
 .press-photo .dl { color: var(--ink); transition: color .2s; }
 .press-photo:hover .dl { color: var(--violet); }
+.press-hero { display: block; overflow: hidden; }
+.press-hero img { width: 100%; aspect-ratio: 21/9; object-fit: cover; object-position: 50% 45%; transition: transform .8s ease; }
+.press-hero:hover img { transform: scale(1.02); }
 .credit { font-size: 11px; letter-spacing: .2em; color: var(--mute); text-transform: uppercase; }
 .press-list { display: grid; gap: 14px; }
 .press-list a { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); transition: color .2s; }
@@ -111,13 +114,13 @@
   <!-- PRESS PHOTOS -->
   <section class="press-section">
     <h2>PRESS PHOTOS</h2>
-    <div class="press-grid">
-      <a class="press-photo" href="/press-kit/DieGryn_Climax_cover.jpg" download><img src="/press-kit/DieGryn_Climax_cover_thumb.jpg" alt="Climax cover art" loading="lazy"><span>Climax · Cover</span><span class="dl">Download</span></a>
-      <a class="press-photo" href="/press-kit/DieGryn_Climax_01.jpg" download><img src="/press-kit/DieGryn_Climax_01_thumb.jpg" alt="Die Gryn seated against a grand piano in violet light" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
-      <a class="press-photo" href="/press-kit/DieGryn_Climax_02.jpg" download><img src="/press-kit/DieGryn_Climax_02_thumb.jpg" alt="Die Gryn at a grand piano under a single violet spotlight" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
-      <a class="press-photo" href="/press-kit/DieGryn_Climax_03.jpg" download><img src="/press-kit/DieGryn_Climax_03_thumb.jpg" alt="Die Gryn leaning against a white wall next to an upright piano" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
+    <a class="press-hero" href="/press-kit/DieGryn_Press_Photos.zip" download>
+      <img src="/press-kit/DieGryn_Climax_02.jpg" alt="Die Gryn at a grand piano under a single violet spotlight" loading="lazy">
+    </a>
+    <div class="press-links" style="margin-top:24px; align-items:center;">
+      <a class="btn" href="/press-kit/DieGryn_Press_Photos.zip" download>Download photos (ZIP)</a>
+      <span class="credit">4 hi-res photos · Photos: Alfon López · Free to use for editorial coverage, with credit</span>
     </div>
-    <p class="credit" style="margin-top:22px;">Photos: Alfon López · Free to use for editorial coverage of Die Gryn, with credit.</p>
   </section>
 
   <!-- LOGO -->
@@ -140,6 +143,25 @@
       <a href="https://notion.online/undiscovered-289-kidwild-bel-cobain-tsatamis/" target="_blank" rel="noopener">
         <span class="outlet">NOTION</span>
         <span class="title">"Vroom Vroom" featured in Undiscovered #289</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- INTERVIEWS -->
+  <section class="press-section">
+    <h2>INTERVIEWS &amp; LIVE</h2>
+    <div class="press-list">
+      <a href="https://substack.com/home/post/p-225849030" target="_blank" rel="noopener">
+        <span class="outlet">OUR PRIDE</span>
+        <span class="title">Live from Barcelona · OUT LOUD Queer Music Showcase, hosted by Kenney Fitzpatrick</span>
+      </a>
+      <a href="https://www.youtube.com/watch?v=d8j402UKsLI" target="_blank" rel="noopener">
+        <span class="outlet">THE JADEN SHOW</span>
+        <span class="title">Interview with Jaden Cornelious</span>
+      </a>
+      <a href="https://www.youtube.com/watch?v=jyOjWX37FYE" target="_blank" rel="noopener">
+        <span class="outlet">FASHION FRAME FORUM</span>
+        <span class="title">Interview</span>
       </a>
     </div>
   </section>

@@ -49,6 +49,23 @@
 .video-grid a:hover img { transform: scale(1.04); }
 .video-grid .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 34px; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
 .video-grid h4 { font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: -32px; }
+.facts div { padding: 18px 0; border-bottom: 1px solid var(--line); }
+.facts dt { font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px; }
+.facts dd { font-size: 16px; }
+.bio-block { display: grid; gap: 10px; max-width: 75ch; margin-bottom: 28px; }
+.bio-head { display: flex; align-items: center; gap: 16px; }
+.bio-head .label { font-size: 11px; letter-spacing: .25em; text-transform: uppercase; color: var(--gold); }
+.copy { background: none; border: 1px solid var(--line); color: var(--ink); font: inherit; font-size: 10px; letter-spacing: .25em; text-transform: uppercase; padding: 6px 12px; cursor: pointer; transition: border-color .2s, color .2s; }
+.copy:hover { border-color: var(--violet); color: var(--violet); }
+.bio-block p { line-height: 1.75; color: rgba(244,238,246,.8); }
+.logo-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.logo-tile { display: grid; gap: 10px; font-size: 11px; letter-spacing: .2em; text-transform: uppercase; }
+.logo-tile img { width: 100%; aspect-ratio: 3/1; object-fit: contain; padding: 8% 12%; }
+.logo-tile.dark img { background: var(--velvet); }
+.logo-tile.light img { background: #f4eef6; }
+.logo-tile .dl { color: var(--ink); } .logo-tile:hover .dl { color: var(--violet); }
+@media (max-width: 640px) { .facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .logo-grid { grid-template-columns: 1fr; } }
 @media (max-width: 900px) {
   .press-intro { grid-template-columns: 1fr; }
   .press-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -68,20 +85,28 @@
 <main class="block page press-page">
   <div class="block-head"><h1 class="page-title">PRESS</h1></div>
 
-  <!-- BIO + LATEST RELEASE -->
-  <div class="press-intro">
-    <img src="climax-cover.jpg" alt="Climax cover art: Die Gryn seated against a grand piano in violet light">
-    <div class="press-text">
-      <div class="eyebrow tag">Latest release · Out now</div>
-      <h3>CLIMAX</h3>
-      <p>Die Gryn is a pop artist, singer and songwriter based between Copenhagen and Barcelona. Born in Buenos Aires and shaped by years in Denmark's club scene, he writes about desire, heartbreak, the urge to be his truest self and what makes him uncomfortable. Some songs are made for the dance floor, others for listening closely. He is currently working on his debut album.</p>
-      <p>"Climax" opens a new era: a world where a baroque court and an underground club collide.</p>
-      <div class="press-links">
-        <a class="btn" href="https://ffm.to/die-gryn-climax" target="_blank" rel="noopener">Listen</a>
-        <a class="btn" href="mailto:contact@diegryn.com">Contact</a>
-      </div>
+  <!-- QUICK FACTS -->
+  <dl class="facts">
+    <div><dt>Artist</dt><dd>Die Gryn</dd></div>
+    <div><dt>Based in</dt><dd>Copenhagen &amp; Barcelona</dd></div>
+    <div><dt>From</dt><dd>Buenos Aires</dd></div>
+    <div><dt>Genre</dt><dd>Pop · Dance-pop</dd></div>
+    <div><dt>Latest release</dt><dd>"Climax" · 20 Nov 2026</dd></div>
+    <div><dt>Label</dt><dd>Independent</dd></div>
+  </dl>
+
+  <!-- BIO -->
+  <section class="press-section">
+    <h2>BIO</h2>
+    <div class="bio-block">
+      <div class="bio-head"><span class="label">Short</span><button class="copy" data-copy="bio-short">Copy</button></div>
+      <p id="bio-short">Die Gryn is a pop artist, singer and songwriter based between Copenhagen and Barcelona.</p>
     </div>
-  </div>
+    <div class="bio-block">
+      <div class="bio-head"><span class="label">Long</span><button class="copy" data-copy="bio-long">Copy</button></div>
+      <p id="bio-long">Die Gryn is a pop artist, singer and songwriter based between Copenhagen and Barcelona. Born in Buenos Aires and shaped by years in Denmark's club scene, he writes about desire, heartbreak, the urge to be his truest self and what makes him uncomfortable. Some songs are made for the dance floor, others for listening closely. His latest single, "Climax", opens a new era: a world where a baroque court and an underground club collide. He is currently working on his debut album.</p>
+    </div>
+  </section>
 
   <!-- PRESS PHOTOS -->
   <section class="press-section">
@@ -95,6 +120,15 @@
     <p class="credit" style="margin-top:22px;">Photos: Alfon López · Free to use for editorial coverage of Die Gryn, with credit.</p>
   </section>
 
+  <!-- LOGO -->
+  <section class="press-section">
+    <h2>LOGO</h2>
+    <div class="logo-grid">
+      <a class="logo-tile dark" href="press/DieGryn_logo_white.png" download><img src="press/DieGryn_logo_white.png" alt="DIE GRYN logo, white"><span class="dl">Download · White PNG</span></a>
+      <a class="logo-tile light" href="press/DieGryn_logo_black.png" download><img src="press/DieGryn_logo_black.png" alt="DIE GRYN logo, black"><span class="dl">Download · Black PNG</span></a>
+    </div>
+  </section>
+
   <!-- FEATURED IN -->
   <section class="press-section">
     <h2>FEATURED IN</h2>
@@ -106,23 +140,25 @@
     </div>
   </section>
 
-  <!-- VIDEOS -->
-  <section class="press-section">
-    <h2>VIDEOS</h2>
-    <div class="video-grid">
-      <a href="https://youtu.be/r1-QCB7x704" target="_blank" rel="noopener"><div class="thumb"><img src="Climax_lyric_video_thumbnail.jpg" alt="" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span></div><h4>Climax (Lyric Video)</h4></a>
-      <a href="https://www.youtube.com/watch?v=uVJJA8kRJI0" target="_blank" rel="noopener"><div class="thumb"><img src="vroom-vroom-video.jpg" alt="" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span></div><h4>Vroom Vroom (Official Video)</h4></a>
-    </div>
-  </section>
-
   <!-- CONTACT -->
   <section class="press-section">
     <h2>CONTACT</h2>
     <p class="contact-line">Press, radio, sync, collaborations and bookings: <span>contact@diegryn.com</span></p>
+    <div style="margin-top:20px;"><a class="btn" href="mailto:contact@diegryn.com">Contact</a></div>
   </section>
 </main>
 
 <div id="site-footer"></div>
+<script>
+document.querySelectorAll('.copy').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var t = document.getElementById(b.dataset.copy).textContent;
+    (navigator.clipboard ? navigator.clipboard.writeText(t) : Promise.reject()).then(function () {
+      b.textContent = 'Copied'; setTimeout(function () { b.textContent = 'Copy'; }, 1600);
+    }).catch(function () {});
+  });
+});
+</script>
 <script src="/site.js"></script>
 </body>
 </html>

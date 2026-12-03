@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Die Gryn | About</title>
-<meta name="description" content="About Die Gryn, pop artist, singer and songwriter based in Barcelona. Press and partnerships.">
+<meta name="description" content="About Die Gryn, pop artist, singer and songwriter based between Copenhagen and Barcelona. Press and partnerships.">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -17,15 +17,23 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 
 <link rel="stylesheet" href="/climax.css">
+<style>
+/* About page only: less empty space so the whole page fits in one view on desktop */
+.about-page { padding-top: 100px !important; padding-bottom: 32px; min-height: 0; }
+.about-page .block-head { margin-bottom: 24px; }
+@media (min-width: 901px) {
+  .about-page .about img { max-height: calc(100vh - 330px); min-height: 300px; }
+}
+</style>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"fb1eb0563e90af594dcdbcfdfe4661d"})});</script>
 </head>
 
 <body class="solid-header">
 <div id="site-header"></div>
 
-<main class="block page">
+<main class="block page about-page">
 
-  <div class="block-head"><h1 class="page-title">ABOUT</h1><span>Press &amp; partnerships</span></div>
+  <div class="block-head"><h1 class="page-title">ABOUT</h1></div>
   <div class="about reveal">
     <img src="climax-about.jpg" alt="Die Gryn leaning on a grand piano in violet light, wearing a black velvet jacket with lace cuffs" loading="lazy">
     <div class="about-text">

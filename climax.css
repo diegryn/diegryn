@@ -175,7 +175,7 @@ footer a:hover { color: var(--ink); }
 }
 
 /* ---------- inner pages (about, press, legal) ---------- */
-.page { padding-top: 150px !important; min-height: calc(100vh - 110px); }
+.page { padding-top: 100px !important; min-height: calc(100vh - 110px); }
 .page-title { font-family: var(--display); font-weight: 500; font-size: clamp(26px, 3vw, 40px); letter-spacing: .3em; }
 .contact-line { font-size: 13px; color: var(--mute); }
 .contact-line span { color: var(--ink); user-select: all; }

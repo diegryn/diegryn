@@ -2,10 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Die Gryn | Press</title>
-<meta name="description" content="Press, radio, sync and industry enquiries for Die Gryn.">
+<meta name="description" content="Press kit for Die Gryn: bio, latest release, press photos, videos and contact for press, radio, sync and industry enquiries.">
 <link rel="icon" href="/favicon.ico">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -18,19 +17,109 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
 
 <link rel="stylesheet" href="/climax.css">
+<style>
+/* Press page only */
+.press-page { padding-top: 100px !important; }
+.press-page .block-head { margin-bottom: 32px; }
+.press-section { margin-top: 64px; }
+.press-section h2 { font-family: var(--display); font-weight: 500; font-size: clamp(18px, 2vw, 24px); letter-spacing: .3em; margin-bottom: 24px; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.press-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 80px); align-items: start; }
+.press-intro img { width: 100%; aspect-ratio: 1; object-fit: cover; box-shadow: 0 30px 80px rgba(185,140,255,.14); }
+.press-text { display: grid; gap: 18px; max-width: 58ch; }
+.press-text p { line-height: 1.75; color: rgba(244,238,246,.8); }
+.press-text .tag { color: var(--gold); }
+.press-text h3 { font-family: var(--display); font-weight: 500; font-size: clamp(28px, 3.6vw, 48px); letter-spacing: .12em; line-height: 1; }
+.press-links { display: flex; gap: 12px; flex-wrap: wrap; }
+.press-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+.press-photo { display: grid; gap: 8px; font-size: 11px; letter-spacing: .2em; color: var(--mute); text-transform: uppercase; }
+.press-photo img { width: 100%; aspect-ratio: 4/5; object-fit: cover; background: var(--velvet); transition: transform .7s ease, box-shadow .4s ease; }
+.press-photo:hover img { box-shadow: 0 0 0 1px rgba(185,140,255,.45); }
+.press-photo .dl { color: var(--ink); transition: color .2s; }
+.press-photo:hover .dl { color: var(--violet); }
+.credit { font-size: 11px; letter-spacing: .2em; color: var(--mute); text-transform: uppercase; }
+.press-list { display: grid; gap: 14px; }
+.press-list a { display: flex; justify-content: space-between; gap: 20px; padding: 18px 0; border-bottom: 1px solid var(--line); transition: color .2s; }
+.press-list a:hover { color: var(--violet); }
+.press-list .outlet { font-family: var(--display); letter-spacing: .2em; }
+.press-list .title { color: rgba(244,238,246,.75); text-align: right; }
+.video-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+.video-grid a { display: grid; gap: 10px; }
+.video-grid .thumb { position: relative; overflow: hidden; background: var(--velvet); }
+.video-grid img { width: 100%; aspect-ratio: 16/9; object-fit: cover; transition: transform .7s ease; }
+.video-grid a:hover img { transform: scale(1.04); }
+.video-grid .play { position: absolute; inset: 0; display: grid; place-items: center; font-size: 34px; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+.video-grid h4 { font-size: 14px; font-weight: 600; letter-spacing: .04em; }
+@media (max-width: 900px) {
+  .press-intro { grid-template-columns: 1fr; }
+  .press-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .press-grid, .video-grid { grid-template-columns: 1fr; }
+  .press-list a { flex-direction: column; gap: 6px; }
+  .press-list .title { text-align: left; }
+}
+</style>
 <script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"fb1eb0563e90af594dcdbcfdfe4661d"})});</script>
 </head>
 
 <body class="solid-header">
 <div id="site-header"></div>
 
-<main class="block page">
+<main class="block page press-page">
   <div class="block-head"><h1 class="page-title">PRESS</h1></div>
-  <div class="legal">
-    <p>For press, radio, sync &amp; industry enquiries.</p>
-    <p class="contact-line">Contact: <span>contact@diegryn.com</span></p>
-    <div><a class="btn" href="mailto:contact@diegryn.com">Contact</a></div>
+
+  <!-- BIO + LATEST RELEASE -->
+  <div class="press-intro">
+    <img src="climax-cover.jpg" alt="Climax cover art: Die Gryn seated against a grand piano in violet light">
+    <div class="press-text">
+      <div class="eyebrow tag">Latest release · Out now</div>
+      <h3>CLIMAX</h3>
+      <p>Die Gryn is a pop artist, singer and songwriter based between Copenhagen and Barcelona. Born in Buenos Aires and shaped by years in Denmark's club scene, he writes about desire, heartbreak, the urge to be his truest self and what makes him uncomfortable. Some songs are made for the dance floor, others for listening closely. He is currently working on his debut album.</p>
+      <p>"Climax" opens a new era: a world where a baroque court and an underground club collide.</p>
+      <div class="press-links">
+        <a class="btn" href="https://ffm.to/die-gryn-climax" target="_blank" rel="noopener">Listen</a>
+        <a class="btn" href="mailto:contact@diegryn.com">Contact</a>
+      </div>
+    </div>
   </div>
+
+  <!-- PRESS PHOTOS -->
+  <section class="press-section">
+    <h2>PRESS PHOTOS</h2>
+    <div class="press-grid">
+      <a class="press-photo" href="press/DieGryn_Climax_cover.jpg" download><img src="press/DieGryn_Climax_cover_thumb.jpg" alt="Climax cover art" loading="lazy"><span>Climax · Cover</span><span class="dl">Download</span></a>
+      <a class="press-photo" href="press/DieGryn_Climax_01.jpg" download><img src="press/DieGryn_Climax_01_thumb.jpg" alt="Die Gryn seated against a grand piano in violet light" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
+      <a class="press-photo" href="press/DieGryn_Climax_02.jpg" download><img src="press/DieGryn_Climax_02_thumb.jpg" alt="Die Gryn at a grand piano under a single violet spotlight" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
+      <a class="press-photo" href="press/DieGryn_Climax_03.jpg" download><img src="press/DieGryn_Climax_03_thumb.jpg" alt="Die Gryn leaning against a white wall next to an upright piano" loading="lazy"><span>Climax · Editorial</span><span class="dl">Download</span></a>
+    </div>
+    <p class="credit" style="margin-top:22px;">Photos: Alfon López · Free to use for editorial coverage of Die Gryn, with credit.</p>
+  </section>
+
+  <!-- FEATURED IN -->
+  <section class="press-section">
+    <h2>FEATURED IN</h2>
+    <div class="press-list">
+      <a href="https://www.kaltblut-magazine.com/die-gryn-unleashes-vroom-vroom-a-playful-satire-on-masculinity/" target="_blank" rel="noopener">
+        <span class="outlet">KALTBLUT</span>
+        <span class="title">Die Gryn unleashes "Vroom Vroom", a playful satire on masculinity</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="press-section">
+    <h2>VIDEOS</h2>
+    <div class="video-grid">
+      <a href="https://youtu.be/r1-QCB7x704" target="_blank" rel="noopener"><div class="thumb"><img src="Climax_lyric_video_thumbnail.jpg" alt="" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span></div><h4>Climax (Lyric Video)</h4></a>
+      <a href="https://www.youtube.com/watch?v=uVJJA8kRJI0" target="_blank" rel="noopener"><div class="thumb"><img src="vroom-vroom-video.jpg" alt="" loading="lazy"><span class="play"><i class="fa-solid fa-play"></i></span></div><h4>Vroom Vroom (Official Video)</h4></a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="press-section">
+    <h2>CONTACT</h2>
+    <p class="contact-line">Press, radio, sync, collaborations and bookings: <span>contact@diegryn.com</span></p>
+  </section>
 </main>
 
 <div id="site-footer"></div>
